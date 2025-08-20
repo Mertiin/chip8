@@ -1,0 +1,4 @@
+.vscode
+/target
+
+convert_to_binary.ps1
